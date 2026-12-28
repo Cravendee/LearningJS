@@ -3,11 +3,11 @@
 I'm learning JavaScript, React, Vue, Svelte, and Node
 from JavaScript All-in-One by Chris Minnick
 
-#Gamelet
+## Gamelet
 
 A starter program for writing JS and JS Games
 
-##Usage
+### Usage
 
 1. Include gamelet.js in an HTML document containing an
    element with an id of 'ball'
